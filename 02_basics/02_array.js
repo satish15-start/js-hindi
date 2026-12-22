@@ -18,9 +18,9 @@ const real_another_array=another_array.flat(Infinity) // kitni depth tak recursi
 // console.log(real_another_array);
 
 
-console.log(Array.isArray("Satish")); // check if array
-console.log(Array.from("Satish"));// convert into array
-console.log(Array.from({name:"Satish"})); //Interesting 
+// console.log(Array.isArray("Satish")); // check if array
+// console.log(Array.from("Satish"));// convert into array
+// console.log(Array.from({name:"Satish"})); //Interesting 
 //Keys se banana hai ya values se ye pata nhi hota isliye khaali array de deta hai
 
 let score1=100

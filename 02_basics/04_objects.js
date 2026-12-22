@@ -34,7 +34,7 @@ const obj4={
 //const obj3= {obj1,obj2}
 //const obj3=Object.assign({},obj1,obj2,obj4) // (target,sources)
 const obj3={...obj1,...obj2} // Spread operator
-console.log(obj3);
+// console.log(obj3);
 
 
 const users=[
@@ -52,14 +52,14 @@ const users=[
     },
 ]
 
-console.log(users[1].email);
+// console.log(users[1].email);
 
-console.log(tinderUser);
-console.log(Object.keys(tinderUser)); // this is important
-console.log(Object.values(tinderUser));
-console.log(Object.entries(tinderUser));
+// console.log(tinderUser);
+// console.log(Object.keys(tinderUser)); // this is important
+// console.log(Object.values(tinderUser));
+// console.log(Object.entries(tinderUser));
 
-console.log(tinderUser.hasOwnProperty('isLoggedIn')); // check if it is there or not
+// console.log(tinderUser.hasOwnProperty('isLoggedIn')); // check if it is there or not
 
 
 //Destructuring
@@ -72,7 +72,7 @@ const course={
 const {courseInstructor:Instructor}=course// baar baar likhne se avoid karne ke liye
 console.log(Instructor); 
 
-//JSON  APIs JSON ke format me milti hai
+//JSON --> APIs JSON ke format me milti hai
 // {
 //     "name":"Satish",
 //     "courseName":"JS in hindi",
