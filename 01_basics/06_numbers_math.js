@@ -2,10 +2,10 @@ const score=400
 //console.log(score);
 const balance=new Number(100)
 //console.log(balance);
-//console.log(balance.toString().length);
+// console.log(balance.toString().length);
 //console.log(balance.toFixed(2)); // Decimal value to 2 decimal places
 const otherNumber=1123.8966
-//console.log(otherNumber.toPrecision(3)); // this is tricky check for other number also like 23.8966 and 123.8966
+// console.log(otherNumber.toPrecision(3)); // this is tricky check for other number also like 23.8966 and 123.8966
 
 const hundreds=1000000
 //console.log(hundreds.toLocaleString('en-IN')); // commas ke saath aa jayega
@@ -19,10 +19,10 @@ const hundreds=1000000
 // console.log(Math.floor(4.2));
 // console.log(Math.min(2,4,1,8));
 
-console.log(Math.random()); // 0 se 1 ke beech ki value aayegi randomly including 0 and 1
+// console.log(Math.random()); // 0 se 1 ke beech ki value aayegi randomly including 0 and excluding 1
 
-console.log(Math.floor(Math.random()*10)+1);
+// console.log(Math.floor(Math.random()*10)+1);
 
 const min=10
 const max=20
-console.log(Math.floor(Math.random() * (max-min+1))+min) ; // Check this one again
+// console.log(Math.floor(Math.random() * (max-min+1))+min) ; 

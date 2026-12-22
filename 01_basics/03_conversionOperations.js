@@ -1,5 +1,5 @@
 let score=undefined
-//console.log(typeof (score));
+// console.log(typeof (score));
 let valueInNumber=Number (score)
 //console.log(typeof (valueInNumber));
 //console.log(valueInNumber); //NaN not a number   // NaN ka typeof number hi hota hai
@@ -34,18 +34,20 @@ let str2=" Lundbuddhi"
 let str3=str1+str2
 //console.log(str3);
 
-// console.log("1"+2);
-// console.log(1+"2");
-// console.log("1"+2+2); 
-// console.log(1+2+"2");
+// console.log("1"+2); -->12
+// console.log(1+"2"); -->12
+//console.log("1"+2+2); -->122
+//console.log(1+2+"2"); -->32
 
-// console.log(+true);
-// console.log(true+);
-//console.log(+"");
+// console.log(+true); // the + converts the values in numbers
+// let check=+true
+// console.log(typeof check);
+// console.log(true+2);
+// console.log(+"");
 
 let num1,num2,num3
 num1=num2=num3=2+2
 let gamecounter=100
-gamecounter++ //Postfix increment  Read it by mdn documentation
+gamecounter++ //Postfix increment  
 ++gamecounter //Prefix increment
-console.log(gamecounter);
+// console.log(gamecounter);

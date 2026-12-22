@@ -10,7 +10,7 @@ Prefer not to use var
 because of issue in block scope and functional scope
 */
 
-console.log(accountId);
+//console.log(accountId);
 accountEmail="hc#hc.com"
 accountPassword="32312"
 accountCity="Lucknow"
